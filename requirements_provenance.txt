@@ -1,0 +1,13 @@
+graphviz==0.21
+isodate==0.7.2
+lxml==6.1.1
+neo4j==5.28.4
+networkx==3.2.1
+prov==2.1.1
+pydot==4.0.1
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.1
+pytz==2026.2
+rdflib==7.6.0
+six==1.17.0

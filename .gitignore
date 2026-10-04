@@ -37,3 +37,17 @@ notebooks/algorithm/*/outputs/
 
 # macOS Finder metadata is local to each machine.
 .DS_Store
+
+# Files Created by provenance pipline
+prov/template/time_series_template_prov_graph.dot
+prov/template/time_series_template_prov_graph.pdf
+prov/template/time_series_template_prov_graph.png
+prov/template/time_series_template_prov_graph.svg
+prov/template/time_series_template_prov.json
+prov/template/time_series_template_provdeck.json
+prov/time_series_example/time_series_prov.dot
+prov/time_series_example/time_series_prov.json
+prov/time_series_example/time_series_prov.pdf
+prov/time_series_example/time_series_prov.png
+prov/time_series_example/time_series_prov.svg
+prov/time_series_example/time_series_provdeck.json
