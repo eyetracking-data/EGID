@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  neo4j:
+    image: neo4j:latest
+    container_name: my_neo4j
+    ports:
+      - "7474:7474" # browser
+      - "7687:7687" # python
+    environment:
+      - NEO4J_AUTH=neo4j/provenance
+      - NEO4J_PLUGINS=["apoc"]
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+
+volumes:
+  neo4j_data:
+  neo4j_logs:

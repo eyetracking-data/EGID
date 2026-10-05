@@ -1,0 +1,622 @@
+{
+  "run": {
+    "run_id": "run-20260825T221046+0200-12d8547c",
+    "started_at": "2026-08-25T22:10:46.109404+02:00",
+    "finished_at": "2026-08-25T22:10:46.673416+02:00",
+    "duration_seconds": 0.564012,
+    "pipeline_implementation": {
+      "path": "algorithmus/allgemeine_preprocessing_pipeline/rf_domain_imputation.py",
+      "sha256": "ce87eaec98935c107dd701b8ab9491e9e03ade416400cdc44fff90198bcd211a"
+    },
+    "execution_notebook": {
+      "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/01_beispielaufruf.ipynb",
+      "format": "ipynb",
+      "size_bytes": 4739,
+      "modified_at": "2026-08-25T22:06:52.028502+02:00",
+      "sha256": "e99165b96e05fafd0ded0f284460cfae0c434940bac97d3f067b9215c55071e4"
+    },
+    "configuration_file": {
+      "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_provenance_logs/run-20260825T221046+0200-12d8547c/configuration.txt",
+      "format": "txt",
+      "size_bytes": 326,
+      "modified_at": "2026-08-25T22:10:46.114248+02:00",
+      "sha256": "5f98792622485b8ae0690ee8e76d8427366b2629d4092d04598291caa90f5457"
+    },
+    "comment": "Test"
+  },
+  "agents": {
+    "executor": {
+      "name": "Oliver",
+      "information_file": {
+        "path": "algorithmus/person_info_examples/executor_example.json",
+        "format": "json",
+        "size_bytes": 371,
+        "modified_at": "2026-08-13T13:34:34.173000+02:00",
+        "sha256": "4bf060fe7d15895da92804467c63bc245bc86ac44e472ac4f9082e45b4ddc5cd"
+      }
+    },
+    "responsible_person": {
+      "name": "Jenny",
+      "information_file": {
+        "path": "algorithmus/person_info_examples/executor_responsible_person_example.json",
+        "format": "json",
+        "size_bytes": 384,
+        "modified_at": "2026-08-14T08:22:39.954000+02:00",
+        "sha256": "27465ccf6b9ad23548aa859cb8239791df744014cc85ed00c7be13f4ff959eb8"
+      }
+    }
+  },
+  "configuration": {
+    "domain": "eye_tracking",
+    "sampling_rate_hz": 1000.0,
+    "timestamp_col": null,
+    "timestamp_unit": "ms",
+    "validity_col": null,
+    "outlier_method": "zscore",
+    "outlier_threshold": 2.1,
+    "standardization_method": "zscore",
+    "impute_outside_validated_gap_range": false
+  },
+  "activities": {
+    "outlier_detection": {
+      "metadata_file": {
+        "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_provenance_logs/run-20260825T221046+0200-12d8547c/outlier_metadata.json",
+        "format": "json",
+        "size_bytes": 1825,
+        "modified_at": "2026-08-25T22:10:46.234551+02:00",
+        "sha256": "6dc8ec70309c209da87e6a371f7e6ce6ec0a89c64e79e24923e5212bde93d865"
+      },
+      "implementation": {
+        "path": "algorithmus/allgemeine_preprocessing_pipeline/outlier.py",
+        "sha256": "64821fce384ebd4159943e6638d08356e6daea971ee3f00a86ffbe454a10c235"
+      },
+      "timing": {
+        "started_at": "2026-08-25T22:10:46.115613+02:00",
+        "finished_at": "2026-08-25T22:10:46.230660+02:00",
+        "duration_seconds": 0.115047
+      },
+      "details": {
+        "method": "zscore",
+        "threshold": 2.1,
+        "outlier_regions": [
+          {
+            "outlier_number": 1,
+            "start_idx_inclusive": 16796,
+            "end_idx_exclusive": 16884,
+            "length_samples": 88
+          },
+          {
+            "outlier_number": 2,
+            "start_idx_inclusive": 54516,
+            "end_idx_exclusive": 54616,
+            "length_samples": 100
+          }
+        ],
+        "mean": 0.10036689883684057,
+        "std": 4.476756822948263,
+        "outlier_count": 188,
+        "outlier_region_count": 2,
+        "input_file": {
+          "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/example_data/S_5001_S1_TEX.csv",
+          "format": "csv",
+          "size_bytes": 2541498,
+          "modified_at": "2026-08-13T13:37:05.550000+02:00",
+          "sha256": "384052dffb5ccdab94360a4ad2628eea4458cac70567c1b2f20e85cdaaea7a92"
+        },
+        "file_after_outlier_detection": {
+          "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_imputed_after_outlier_detection.csv",
+          "format": "csv",
+          "size_bytes": 2235037,
+          "modified_at": "2026-08-25T22:10:46.230542+02:00",
+          "sha256": "d135bd582fc6e254194a2f517d0479906ffcf4de67af664490f0cd57b09112ef"
+        }
+      }
+    },
+    "missing_value_imputation": {
+      "metadata_file": {
+        "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_provenance_logs/run-20260825T221046+0200-12d8547c/missing_value_metadata.json",
+        "format": "json",
+        "size_bytes": 19389,
+        "modified_at": "2026-08-25T22:10:46.568508+02:00",
+        "sha256": "34722f426745df0cf91886ce58e8206ee7b4a75ed2a28d9ae629a5ace1a0d17f"
+      },
+      "implementation": {
+        "path": "algorithmus/allgemeine_preprocessing_pipeline/missing_values.py",
+        "sha256": "98e80c8fc304d67b80dc8e0499b53e7f1870a45281469ad06ac64e80463d0676"
+      },
+      "timing": {
+        "started_at": "2026-08-25T22:10:46.234573+02:00",
+        "finished_at": "2026-08-25T22:10:46.565128+02:00",
+        "duration_seconds": 0.330555
+      },
+      "details": {
+        "imputation_model": {
+          "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/data/eyetracking/final/artifacts/final_native_7_global_selector_0ms_to_250ms/native_7_selector.joblib",
+          "format": "joblib",
+          "size_bytes": 5795183,
+          "modified_at": "2026-08-13T12:09:57.924000+02:00",
+          "sha256": "f42cf9bbdaff4b51e8cce4bf3c6509d2f71630e187cd3a2f7da83eb296bbda85"
+        },
+        "gap_count": 6,
+        "gaps": [
+          {
+            "gap_number": 1,
+            "gap_start_idx_inclusive": 13315,
+            "gap_end_idx_exclusive": 13389,
+            "gap_length_samples": 74,
+            "realized_gap_duration_ms": 74.0,
+            "within_validated_gap_duration_range": true,
+            "gap_characteristics": {
+              "realized_gap_duration_ms": 74.0,
+              "left_context_valid_fraction": 1.0,
+              "right_context_valid_fraction": 1.0,
+              "normalized_boundary_jump": 0.34828475275470877,
+              "normalized_mean_difference_right_minus_left": -0.8883595490947712,
+              "local_std_over_scale": 0.4679043195395007,
+              "local_range_over_scale": 1.0499339838128308,
+              "normalized_trend_before": -7.497774674416815,
+              "normalized_trend_after": 0.3208374725569606,
+              "normalized_trend_difference": 7.818612146973776,
+              "trend_before_r2": 0.5943219922440548,
+              "trend_after_r2": 0.38782828107960343,
+              "normalized_median_absolute_velocity_left": 0.840752819256911,
+              "normalized_median_absolute_velocity_right": 0.4285917573658459,
+              "normalized_p90_absolute_velocity_left": 32.73695776871815,
+              "normalized_p90_absolute_velocity_right": 2.9989686804543982
+            },
+            "feature_diagnostics": {
+              "local_iqr": 13.63302,
+              "local_std": 6.3789489463684035,
+              "local_range": 14.313771,
+              "left_mean": 7.57887366216216,
+              "right_mean": -4.532149837837838,
+              "boundary_difference": -4.7481729999999995,
+              "absolute_boundary_difference": 4.7481729999999995,
+              "n_valid_left": 74.0,
+              "n_valid_right": 74.0,
+              "gap_length_samples": 74.0,
+              "sampling_rate_hz": 1000.0,
+              "trend_before": -102.21731209181793,
+              "trend_after": 4.373983680118495,
+              "median_absolute_velocity_left": 11.461999999985853,
+              "median_absolute_velocity_right": 5.843000000003725,
+              "p90_absolute_velocity_left": 446.3036000000899,
+              "p90_absolute_velocity_right": 40.88500000000842
+            },
+            "selection_mode": "random_forest",
+            "predicted_method_nrmse": {
+              "forward_fill": 0.21426833947533652,
+              "nearest_boundary": 0.1734441957028716,
+              "linear": 0.13272534180066817,
+              "pchip": 0.1062171799447968,
+              "local_natural_cubic_spline": 0.17009822308266576,
+              "polyfit_bic": 0.24613796333471574,
+              "template": 0.178408378178244
+            },
+            "model_recommended_method": "pchip",
+            "attempted_methods": [
+              {
+                "method": "pchip",
+                "applicable": true,
+                "reason": null
+              }
+            ],
+            "used_method": "pchip",
+            "status": "filled",
+            "left_support_point_count": 74,
+            "right_support_point_count": 74,
+            "support_point_count": 148
+          },
+          {
+            "gap_number": 2,
+            "gap_start_idx_inclusive": 16796,
+            "gap_end_idx_exclusive": 16884,
+            "gap_length_samples": 88,
+            "realized_gap_duration_ms": 88.0,
+            "within_validated_gap_duration_range": true,
+            "gap_characteristics": {
+              "realized_gap_duration_ms": 88.0,
+              "left_context_valid_fraction": 1.0,
+              "right_context_valid_fraction": 1.0,
+              "normalized_boundary_jump": 0.010036090148110702,
+              "normalized_mean_difference_right_minus_left": -0.7831977327477198,
+              "local_std_over_scale": 0.46749545426098005,
+              "local_range_over_scale": 1.1483352896758063,
+              "normalized_trend_before": 0.45479597434186475,
+              "normalized_trend_after": -11.625697774029668,
+              "normalized_trend_difference": -12.08049374837153,
+              "trend_before_r2": 0.25912567458740965,
+              "trend_after_r2": 0.6714159890828086,
+              "normalized_median_absolute_velocity_left": 0.24078061208078164,
+              "normalized_median_absolute_velocity_right": 3.909384865072033,
+              "normalized_p90_absolute_velocity_left": 7.537736481371315,
+              "normalized_p90_absolute_velocity_right": 37.647928492009065
+            },
+            "feature_diagnostics": {
+              "local_iqr": 11.96940225,
+              "local_std": 5.595641142096147,
+              "local_range": 13.744886999999999,
+              "left_mean": 8.162597590909092,
+              "right_mean": -1.2118111136363636,
+              "boundary_difference": 0.12012599999999907,
+              "absolute_boundary_difference": 0.12012599999999907,
+              "n_valid_left": 88.0,
+              "n_valid_right": 88.0,
+              "gap_length_samples": 88.0,
+              "sampling_rate_hz": 1000.0,
+              "trend_before": 5.443635958578458,
+              "trend_after": -139.15265309429068,
+              "median_absolute_velocity_left": 2.881999999996085,
+              "median_absolute_velocity_right": 46.79300000010914,
+              "p90_absolute_velocity_left": 90.2222000000329,
+              "p90_absolute_velocity_right": 450.62320000009237
+            },
+            "selection_mode": "random_forest",
+            "predicted_method_nrmse": {
+              "forward_fill": 0.040223845539783226,
+              "nearest_boundary": 0.03645207723202112,
+              "linear": 0.0325194671319889,
+              "pchip": 0.0304773582476892,
+              "local_natural_cubic_spline": 0.1393683615124904,
+              "polyfit_bic": 0.2269717676392018,
+              "template": 0.15016134335790132
+            },
+            "model_recommended_method": "pchip",
+            "attempted_methods": [
+              {
+                "method": "pchip",
+                "applicable": true,
+                "reason": null
+              }
+            ],
+            "used_method": "pchip",
+            "status": "filled",
+            "left_support_point_count": 88,
+            "right_support_point_count": 88,
+            "support_point_count": 176
+          },
+          {
+            "gap_number": 3,
+            "gap_start_idx_inclusive": 42011,
+            "gap_end_idx_exclusive": 42107,
+            "gap_length_samples": 96,
+            "realized_gap_duration_ms": 96.0,
+            "within_validated_gap_duration_range": true,
+            "gap_characteristics": {
+              "realized_gap_duration_ms": 96.0,
+              "left_context_valid_fraction": 1.0,
+              "right_context_valid_fraction": 1.0,
+              "normalized_boundary_jump": 0.7633389078201696,
+              "normalized_mean_difference_right_minus_left": -0.9715702742538201,
+              "local_std_over_scale": 0.48775154980443836,
+              "local_range_over_scale": 1.0319931352713885,
+              "normalized_trend_before": -1.1610321371916714,
+              "normalized_trend_after": -0.38263070385179626,
+              "normalized_trend_difference": 0.7784014333398752,
+              "trend_before_r2": 0.28914111267241804,
+              "trend_after_r2": 0.4521168444440603,
+              "normalized_median_absolute_velocity_left": 0.863027909656746,
+              "normalized_median_absolute_velocity_right": 0.5812066766498786,
+              "normalized_p90_absolute_velocity_left": 20.891586621497012,
+              "normalized_p90_absolute_velocity_right": 5.290161628187162
+            },
+            "feature_diagnostics": {
+              "local_iqr": 10.07731025,
+              "local_std": 4.915223692297652,
+              "local_range": 10.399715,
+              "left_mean": 6.43279771875,
+              "right_mean": -3.358017364583334,
+              "boundary_difference": -7.692403,
+              "absolute_boundary_difference": 7.692403,
+              "n_valid_left": 96.0,
+              "n_valid_right": 96.0,
+              "gap_length_samples": 96.0,
+              "sampling_rate_hz": 1000.0,
+              "trend_before": -11.700081056701038,
+              "trend_after": -3.855888313890421,
+              "median_absolute_velocity_left": 8.697000000020001,
+              "median_absolute_velocity_right": 5.856999999972257,
+              "p90_absolute_velocity_left": 210.5309999995747,
+              "p90_absolute_velocity_right": 53.31059999988718
+            },
+            "selection_mode": "random_forest",
+            "predicted_method_nrmse": {
+              "forward_fill": 0.5085446279333031,
+              "nearest_boundary": 0.3892121423970826,
+              "linear": 0.30804763908269717,
+              "pchip": 0.2544741426460091,
+              "local_natural_cubic_spline": 0.253850964045987,
+              "polyfit_bic": 0.35010112230014573,
+              "template": 0.3182194098309083
+            },
+            "model_recommended_method": "local_natural_cubic_spline",
+            "attempted_methods": [
+              {
+                "method": "local_natural_cubic_spline",
+                "applicable": true,
+                "reason": null
+              }
+            ],
+            "used_method": "local_natural_cubic_spline",
+            "status": "filled",
+            "left_support_point_count": 96,
+            "right_support_point_count": 96,
+            "support_point_count": 192,
+            "spline_boundary_condition": "natural"
+          },
+          {
+            "gap_number": 4,
+            "gap_start_idx_inclusive": 44080,
+            "gap_end_idx_exclusive": 44154,
+            "gap_length_samples": 74,
+            "realized_gap_duration_ms": 74.0,
+            "within_validated_gap_duration_range": true,
+            "gap_characteristics": {
+              "realized_gap_duration_ms": 74.0,
+              "left_context_valid_fraction": 1.0,
+              "right_context_valid_fraction": 1.0,
+              "normalized_boundary_jump": 1.7741338503547435,
+              "normalized_mean_difference_right_minus_left": 1.1544102513984207,
+              "local_std_over_scale": 0.5956259774824617,
+              "local_range_over_scale": 1.7949438440022147,
+              "normalized_trend_before": -4.506416519219117,
+              "normalized_trend_after": -5.3895272920249395,
+              "normalized_trend_difference": -0.883110772805822,
+              "trend_before_r2": 0.3631441249587746,
+              "trend_after_r2": 0.7489671901266883,
+              "normalized_median_absolute_velocity_left": 4.624530524136718,
+              "normalized_median_absolute_velocity_right": 6.942701452632923,
+              "normalized_p90_absolute_velocity_left": 31.429326791319117,
+              "normalized_p90_absolute_velocity_right": 20.829521717811954
+            },
+            "feature_diagnostics": {
+              "local_iqr": 1.26996675,
+              "local_std": 0.7564251868389751,
+              "local_range": 2.2795189999999996,
+              "left_mean": -1.7871441756756759,
+              "right_mean": -0.3210815405405405,
+              "boundary_difference": 2.253091,
+              "absolute_boundary_difference": 2.253091,
+              "n_valid_left": 74.0,
+              "n_valid_right": 74.0,
+              "gap_length_samples": 74.0,
+              "sampling_rate_hz": 1000.0,
+              "trend_before": -5.722999141059015,
+              "trend_after": -6.844520459089213,
+              "median_absolute_velocity_left": 5.873000000013705,
+              "median_absolute_velocity_right": 8.817000000020512,
+              "p90_absolute_velocity_left": 39.91419999985947,
+              "p90_absolute_velocity_right": 26.452800000024066
+            },
+            "selection_mode": "random_forest",
+            "predicted_method_nrmse": {
+              "forward_fill": 1.1389672233450994,
+              "nearest_boundary": 0.7051771773393773,
+              "linear": 0.568703375746358,
+              "pchip": 0.5591010423889354,
+              "local_natural_cubic_spline": 0.6664913750663622,
+              "polyfit_bic": 0.6659033048761437,
+              "template": 0.6418492672229273
+            },
+            "model_recommended_method": "pchip",
+            "attempted_methods": [
+              {
+                "method": "pchip",
+                "applicable": true,
+                "reason": null
+              }
+            ],
+            "used_method": "pchip",
+            "status": "filled",
+            "left_support_point_count": 74,
+            "right_support_point_count": 74,
+            "support_point_count": 148
+          },
+          {
+            "gap_number": 5,
+            "gap_start_idx_inclusive": 54516,
+            "gap_end_idx_exclusive": 54616,
+            "gap_length_samples": 100,
+            "realized_gap_duration_ms": 100.0,
+            "within_validated_gap_duration_range": true,
+            "gap_characteristics": {
+              "realized_gap_duration_ms": 100.0,
+              "left_context_valid_fraction": 1.0,
+              "right_context_valid_fraction": 1.0,
+              "normalized_boundary_jump": 0.0004532244855558234,
+              "normalized_mean_difference_right_minus_left": -0.8299335452867782,
+              "local_std_over_scale": 0.4672657045114222,
+              "local_range_over_scale": 1.0825941448368952,
+              "normalized_trend_before": 0.06370315664209467,
+              "normalized_trend_after": -8.1743164887376,
+              "normalized_trend_difference": -8.238019645379696,
+              "trend_before_r2": 0.07941641316918835,
+              "trend_after_r2": 0.6036327504854622,
+              "normalized_median_absolute_velocity_left": 0.22740403957358252,
+              "normalized_median_absolute_velocity_right": 3.2434372120657122,
+              "normalized_p90_absolute_velocity_left": 0.9096953379738163,
+              "normalized_p90_absolute_velocity_right": 33.64428513148858
+            },
+            "feature_diagnostics": {
+              "local_iqr": 12.629503,
+              "local_std": 5.90133361692412,
+              "local_range": 13.672626000000001,
+              "left_mean": 8.71726741,
+              "right_mean": -1.76438079,
+              "boundary_difference": -0.0057240000000007285,
+              "absolute_boundary_difference": 0.0057240000000007285,
+              "n_valid_left": 100.0,
+              "n_valid_right": 100.0,
+              "gap_length_samples": 100.0,
+              "sampling_rate_hz": 1000.0,
+              "trend_before": 0.8045392079208045,
+              "trend_after": -103.23755461746099,
+              "median_absolute_velocity_left": 2.872000000006679,
+              "median_absolute_velocity_right": 40.96300000009555,
+              "p90_absolute_velocity_left": 11.489000000026326,
+              "p90_absolute_velocity_right": 424.9106000009904
+            },
+            "selection_mode": "random_forest",
+            "predicted_method_nrmse": {
+              "forward_fill": 0.039144604533640305,
+              "nearest_boundary": 0.036618993426881526,
+              "linear": 0.03242803126971562,
+              "pchip": 0.029793124161137743,
+              "local_natural_cubic_spline": 0.1394222584393746,
+              "polyfit_bic": 0.2468748733414358,
+              "template": 0.15372259002682212
+            },
+            "model_recommended_method": "pchip",
+            "attempted_methods": [
+              {
+                "method": "pchip",
+                "applicable": true,
+                "reason": null
+              }
+            ],
+            "used_method": "pchip",
+            "status": "filled",
+            "left_support_point_count": 100,
+            "right_support_point_count": 100,
+            "support_point_count": 200
+          },
+          {
+            "gap_number": 6,
+            "gap_start_idx_inclusive": 56368,
+            "gap_end_idx_exclusive": 56455,
+            "gap_length_samples": 87,
+            "realized_gap_duration_ms": 87.0,
+            "within_validated_gap_duration_range": true,
+            "gap_characteristics": {
+              "realized_gap_duration_ms": 87.0,
+              "left_context_valid_fraction": 1.0,
+              "right_context_valid_fraction": 1.0,
+              "normalized_boundary_jump": 0.7837236859567852,
+              "normalized_mean_difference_right_minus_left": 1.0041684672632116,
+              "local_std_over_scale": 0.5035807393614827,
+              "local_range_over_scale": 1.1419902927960663,
+              "normalized_trend_before": 0.5167959379416336,
+              "normalized_trend_after": -0.027172656047125335,
+              "normalized_trend_difference": -0.5439685939887589,
+              "trend_before_r2": 0.5146222097459885,
+              "trend_after_r2": 0.00017357923028138433,
+              "normalized_median_absolute_velocity_left": 1.391776683747804,
+              "normalized_median_absolute_velocity_right": 1.8564395543324261,
+              "normalized_p90_absolute_velocity_left": 6.495484507039561,
+              "normalized_p90_absolute_velocity_right": 14.8505684654726
+            },
+            "feature_diagnostics": {
+              "local_iqr": 3.16466,
+              "local_std": 1.59366182262771,
+              "local_range": 3.6140109999999996,
+              "left_mean": -1.810043908045977,
+              "right_mean": 1.3678078735632186,
+              "boundary_difference": 2.480219,
+              "absolute_boundary_difference": 2.480219,
+              "n_valid_left": 87.0,
+              "n_valid_right": 87.0,
+              "gap_length_samples": 87.0,
+              "sampling_rate_hz": 1000.0,
+              "trend_before": 1.63548343296637,
+              "trend_after": -0.08599221768609566,
+              "median_absolute_velocity_left": 4.4044999999893255,
+              "median_absolute_velocity_right": 5.875000000013656,
+              "p90_absolute_velocity_left": 20.556000000047817,
+              "p90_absolute_velocity_right": 46.99699999994252
+            },
+            "selection_mode": "random_forest",
+            "predicted_method_nrmse": {
+              "forward_fill": 0.49190461382625256,
+              "nearest_boundary": 0.403004499254479,
+              "linear": 0.3177662177148599,
+              "pchip": 0.26490579436164774,
+              "local_natural_cubic_spline": 0.273819340508084,
+              "polyfit_bic": 0.3632183504889319,
+              "template": 0.3336073876828726
+            },
+            "model_recommended_method": "pchip",
+            "attempted_methods": [
+              {
+                "method": "pchip",
+                "applicable": true,
+                "reason": null
+              }
+            ],
+            "used_method": "pchip",
+            "status": "filled",
+            "left_support_point_count": 87,
+            "right_support_point_count": 87,
+            "support_point_count": 174
+          }
+        ],
+        "validated_gap_duration_range_ms": [
+          1.0,
+          250.0
+        ],
+        "filled_gap_count": 6,
+        "skipped_gap_count": 0,
+        "input_file": {
+          "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_imputed_after_outlier_detection.csv",
+          "format": "csv",
+          "size_bytes": 2235037,
+          "modified_at": "2026-08-25T22:10:46.230542+02:00",
+          "sha256": "d135bd582fc6e254194a2f517d0479906ffcf4de67af664490f0cd57b09112ef"
+        },
+        "file_after_missing_value_imputation": {
+          "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_imputed_after_missing_value_imputation.csv",
+          "format": "csv",
+          "size_bytes": 2244215,
+          "modified_at": "2026-08-25T22:10:46.565011+02:00",
+          "sha256": "1c5355c964686637efde8efb308ff036c3bfbfd23902cb3f5c27578020ff7f4a"
+        }
+      }
+    },
+    "standardization": {
+      "metadata_file": {
+        "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_provenance_logs/run-20260825T221046+0200-12d8547c/standardization_metadata.json",
+        "format": "json",
+        "size_bytes": 1555,
+        "modified_at": "2026-08-25T22:10:46.673399+02:00",
+        "sha256": "ae15a8cf1e8f2845f6c3e8b5f8b4df11790de1c5ac57c76d98e10ded19e0bfde"
+      },
+      "implementation": {
+        "path": "algorithmus/allgemeine_preprocessing_pipeline/standardization.py",
+        "sha256": "b724b84da9196c27397b402197ed58a96569abc50a47397c65de64d90a75995b"
+      },
+      "timing": {
+        "started_at": "2026-08-25T22:10:46.568534+02:00",
+        "finished_at": "2026-08-25T22:10:46.670448+02:00",
+        "duration_seconds": 0.101914
+      },
+      "details": {
+        "method": "zscore",
+        "status": "applied",
+        "finite_value_count": 60254,
+        "parameters": {
+          "mean": 0.09479596554148112,
+          "std": 4.46456907455849
+        },
+        "input_file": {
+          "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_imputed_after_missing_value_imputation.csv",
+          "format": "csv",
+          "size_bytes": 2244215,
+          "modified_at": "2026-08-25T22:10:46.565011+02:00",
+          "sha256": "1c5355c964686637efde8efb308ff036c3bfbfd23902cb3f5c27578020ff7f4a"
+        },
+        "file_after_standardization": {
+          "path": "/Users/oliverring/Library/CloudStorage/GoogleDrive-oliver2ring@gmail.com/Meine Ablage/SHK_2.0/Alte_Versionen/Hiwi/Random_Forest_Benchmark/Proof_Of_Concept_RF Kopie/algorithmus/allgemeine_preprocessing_pipeline/outputs/S_5001_S1_TEX_x_imputed.csv",
+          "format": "csv",
+          "size_bytes": 2852565,
+          "modified_at": "2026-08-25T22:10:46.670323+02:00",
+          "sha256": "bd6239c3eb68a93feec7886b6d60d324e98f917338b44353a16878f618a6a418"
+        }
+      }
+    }
+  },
+  "summary": {
+    "gaps_before_outlier_detection": 4,
+    "gaps_after_outlier_detection": 6,
+    "filled_gap_count": 6,
+    "skipped_gap_count": 0
+  }
+}
