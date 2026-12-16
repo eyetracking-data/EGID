@@ -4,10 +4,14 @@ stored in the artifact database. The provenance information is then used to crea
 a ProvGraph, which is saved as a DOT, PDF, PNG and SVG file.
 """
 
+from datetime import datetime
+
 from artifact_db import clear_database, add_entity, add_activity, add_edge, load_provcards_from_db, add_agent
 from prov_manager import provcards_to_provdeck, provdeck_to_provjson
 from utils import to_json, to_dict
 from visualizer import visualize_provjson
+
+timestamp = datetime.now()
 
 # load the logfile
 logfile = to_dict("prov/time_series_example/S_5001_S1_TEX_x_provenance.json")
@@ -143,6 +147,10 @@ add_edge("entity-10", "activity-3", "wasGeneratedBy")
 # add_edge("entity-7", "entity-6", "wasDerivedFrom")
 
 
+print(datetime.now()-timestamp, "(Time used for loading logfile and saving it to the database)")
+timestamp = datetime.now()
+
+
 # === ProvGraph Creation ===
 
 # get all provcards saved in the artifact database
@@ -158,5 +166,12 @@ provjson = provdeck_to_provjson(provdeck)
 # save it as a JSON File
 to_json(provjson, "prov/time_series_example/time_series_prov.json")
 
+print(datetime.now()-timestamp, "(Time used for loading ProvCards from the database and ProvDeck and ProvJSON creation)")
+timestamp = datetime.now()
+
 # generate the ProvGraph from the ProvJSON file and save it as DOT, PDF, PNG and SVG
 visualize_provjson("prov/time_series_example/time_series_prov.json", "prov/time_series_example/time_series_prov")
+
+
+print(datetime.now()-timestamp, "(Time used for visualization)")
+timestamp = datetime.now()
