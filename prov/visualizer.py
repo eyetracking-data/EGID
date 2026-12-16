@@ -2,6 +2,8 @@ import re
 from graphviz import Source
 from prov.model import ProvDocument
 from prov.dot import prov_to_dot
+from datetime import datetime
+
 
 
 def visualize_provjson(json_file_path, output_base_name='prov_graph'):
@@ -9,6 +11,8 @@ def visualize_provjson(json_file_path, output_base_name='prov_graph'):
     Loads a W3C PROV JSON file, converts it into a
     PROV document and exports the visualization as PNG, SVG and PDF.
     """
+    
+    timestamp = datetime.now()
     with open(json_file_path, 'r') as f:
         doc = ProvDocument.deserialize(content=f.read(), format='json')
 
@@ -41,8 +45,12 @@ def visualize_provjson(json_file_path, output_base_name='prov_graph'):
     print(f"DOT file successfully created: {dot_file}")
 
     src = Source.from_file(dot_file)
+    print(datetime.now()-timestamp, "(Time used for DOT file creation)")
+    timestamp = datetime.now()
     for fmt in ['png', 'svg', 'pdf']:  #
         src.format = fmt
         cleanup_file = True if fmt == 'pdf' else False
         src.render(filename=output_base_name, cleanup=cleanup_file)
         print(f"{fmt.upper()} file successfully created: {output_base_name}.{fmt}")
+        print(datetime.now()-timestamp, f"(Time used for {fmt.upper()} creation)")
+        timestamp = datetime.now()
