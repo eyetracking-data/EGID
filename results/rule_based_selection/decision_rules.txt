@@ -1,0 +1,539 @@
+Eye Tracking / GazeBase
+|--- local_range_over_scale <= 1.141171
+|   |--- class: local_natural_cubic_spline
+|--- local_range_over_scale >  1.141171
+|   |--- class: local_natural_cubic_spline
+
+Eye Tracking / GazeBaseVR
+|--- normalized_boundary_jump <= 0.485499
+|   |--- normalized_median_absolute_velocity_right <= 15.108714
+|   |   |--- normalized_boundary_jump <= 0.296743
+|   |   |   |--- class: pchip
+|   |   |--- normalized_boundary_jump >  0.296743
+|   |   |   |--- class: forward_fill
+|   |--- normalized_median_absolute_velocity_right >  15.108714
+|   |   |--- realized_gap_duration_ms <= 77.500000
+|   |   |   |--- class: forward_fill
+|   |   |--- realized_gap_duration_ms >  77.500000
+|   |   |   |--- class: nearest_boundary
+|--- normalized_boundary_jump >  0.485499
+|   |--- local_range_over_scale <= 1.120933
+|   |   |--- normalized_boundary_jump <= 0.998051
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- normalized_boundary_jump >  0.998051
+|   |   |   |--- class: local_natural_cubic_spline
+|   |--- local_range_over_scale >  1.120933
+|   |   |--- local_range_over_scale <= 7.368613
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- local_range_over_scale >  7.368613
+|   |   |   |--- class: linear
+
+Eye Tracking / Pedrotti
+|--- normalized_boundary_jump <= 0.371088
+|   |--- class: pchip
+|--- normalized_boundary_jump >  0.371088
+|   |--- class: local_natural_cubic_spline
+
+Eye Tracking / ZuCo
+|--- normalized_p90_absolute_velocity_right <= 4.301788
+|   |--- realized_gap_duration_ms <= 145.000000
+|   |   |--- local_std_over_scale <= 0.494507
+|   |   |   |--- class: pchip
+|   |   |--- local_std_over_scale >  0.494507
+|   |   |   |--- class: local_natural_cubic_spline
+|   |--- realized_gap_duration_ms >  145.000000
+|   |   |--- normalized_trend_after <= 0.196419
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- normalized_trend_after >  0.196419
+|   |   |   |--- class: pchip
+|--- normalized_p90_absolute_velocity_right >  4.301788
+|   |--- normalized_boundary_jump <= 0.219024
+|   |   |--- normalized_p90_absolute_velocity_right <= 68.191586
+|   |   |   |--- class: pchip
+|   |   |--- normalized_p90_absolute_velocity_right >  68.191586
+|   |   |   |--- class: forward_fill
+|   |--- normalized_boundary_jump >  0.219024
+|   |   |--- normalized_p90_absolute_velocity_left <= 31.756529
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- normalized_p90_absolute_velocity_left >  31.756529
+|   |   |   |--- class: linear
+
+Weather / 00232
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.054847
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: polyfit_bic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.054847
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 00427
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.751818
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.751818
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 01048
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.657427
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657427
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 01346
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.206349
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.206349
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.658359
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.658359
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 01420
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 01443
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 01550
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055873
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055873
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 01691
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.628289
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.628289
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.054637
+|   |   |--- normalized_boundary_jump <= 0.751818
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.751818
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.054637
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 01975
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 02014
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.751818
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.751818
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 02667
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.628289
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.628289
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.054637
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.054637
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 03032
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 9.500000
+|   |   |--- realized_gap_duration_hours <= 2.500000
+|   |   |   |--- class: linear
+|   |   |--- realized_gap_duration_hours >  2.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |--- realized_gap_duration_hours >  9.500000
+|   |   |--- normalized_boundary_jump <= 0.274683
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- normalized_boundary_jump >  0.274683
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.751818
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.751818
+|   |   |   |--- class: linear
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 03668
+|--- realized_gap_duration_hours <= 20.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.216374
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.216374
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  9.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  20.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.054637
+|   |   |--- normalized_boundary_jump <= 0.751818
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.751818
+|   |   |   |--- class: linear
+|   |--- normalized_p90_absolute_velocity_right >  0.054637
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 04104
+|--- realized_gap_duration_hours <= 29.500000
+|   |--- realized_gap_duration_hours <= 19.500000
+|   |   |--- realized_gap_duration_hours <= 2.500000
+|   |   |   |--- class: linear
+|   |   |--- realized_gap_duration_hours >  2.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |--- realized_gap_duration_hours >  19.500000
+|   |   |--- normalized_median_absolute_velocity_right <= 0.011604
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- normalized_median_absolute_velocity_right >  0.011604
+|   |   |   |--- class: template
+|--- realized_gap_duration_hours >  29.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055695
+|   |   |--- normalized_boundary_jump <= 0.658117
+|   |   |   |--- class: polyfit_bic
+|   |   |--- normalized_boundary_jump >  0.658117
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055695
+|   |   |--- trend_before_r2 <= 0.418679
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- trend_before_r2 >  0.418679
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 04271
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 2.500000
+|   |   |--- normalized_boundary_jump <= 0.262366
+|   |   |   |--- class: forward_fill
+|   |   |--- normalized_boundary_jump >  0.262366
+|   |   |   |--- class: linear
+|   |--- realized_gap_duration_hours >  2.500000
+|   |   |--- realized_gap_duration_hours <= 8.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- realized_gap_duration_hours >  8.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Weather / 05792
+|--- realized_gap_duration_hours <= 19.500000
+|   |--- realized_gap_duration_hours <= 7.500000
+|   |   |--- realized_gap_duration_hours <= 2.500000
+|   |   |   |--- class: linear
+|   |   |--- realized_gap_duration_hours >  2.500000
+|   |   |   |--- class: local_natural_cubic_spline
+|   |--- realized_gap_duration_hours >  7.500000
+|   |   |--- normalized_boundary_jump <= 0.649906
+|   |   |   |--- class: local_natural_cubic_spline
+|   |   |--- normalized_boundary_jump >  0.649906
+|   |   |   |--- class: local_natural_cubic_spline
+|--- realized_gap_duration_hours >  19.500000
+|   |--- normalized_p90_absolute_velocity_right <= 0.055777
+|   |   |--- normalized_boundary_jump <= 0.657553
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_boundary_jump >  0.657553
+|   |   |   |--- class: polyfit_bic
+|   |--- normalized_p90_absolute_velocity_right >  0.055777
+|   |   |--- realized_gap_duration_hours <= 29.500000
+|   |   |   |--- class: template
+|   |   |--- realized_gap_duration_hours >  29.500000
+|   |   |   |--- class: seasonal_periodic
+
+Traffic / 3
+|--- realized_gap_duration_minutes <= 232.500000
+|   |--- normalized_p90_absolute_velocity_left <= 0.000727
+|   |   |--- trend_after_r2 <= 0.999016
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- trend_after_r2 >  0.999016
+|   |   |   |--- class: seasonal_periodic
+|   |--- normalized_p90_absolute_velocity_left >  0.000727
+|   |   |--- trend_before_r2 <= 0.851143
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- trend_before_r2 >  0.851143
+|   |   |   |--- class: seasonal_periodic
+|--- realized_gap_duration_minutes >  232.500000
+|   |--- realized_gap_duration_minutes <= 427.500000
+|   |   |--- normalized_p90_absolute_velocity_left <= 0.000487
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_p90_absolute_velocity_left >  0.000487
+|   |   |   |--- class: seasonal_periodic
+|   |--- realized_gap_duration_minutes >  427.500000
+|   |   |--- realized_gap_duration_minutes <= 857.500000
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- realized_gap_duration_minutes >  857.500000
+|   |   |   |--- class: seasonal_periodic
+
+Traffic / 4
+|--- realized_gap_duration_minutes <= 247.500000
+|   |--- trend_before_r2 <= 0.998963
+|   |   |--- normalized_p90_absolute_velocity_left <= 0.000727
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_p90_absolute_velocity_left >  0.000727
+|   |   |   |--- class: seasonal_periodic
+|   |--- trend_before_r2 >  0.998963
+|   |   |--- local_std_over_scale <= 0.086603
+|   |   |   |--- class: forward_fill
+|   |   |--- local_std_over_scale >  0.086603
+|   |   |   |--- class: seasonal_periodic
+|--- realized_gap_duration_minutes >  247.500000
+|   |--- realized_gap_duration_minutes <= 437.500000
+|   |   |--- normalized_trend_difference <= -0.000077
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_trend_difference >  -0.000077
+|   |   |   |--- class: seasonal_periodic
+|   |--- realized_gap_duration_minutes >  437.500000
+|   |   |--- normalized_median_absolute_velocity_left <= 0.000016
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_median_absolute_velocity_left >  0.000016
+|   |   |   |--- class: seasonal_periodic
+
+Traffic / 7
+|--- realized_gap_duration_minutes <= 247.500000
+|   |--- trend_after_r2 <= 0.999815
+|   |   |--- normalized_p90_absolute_velocity_left <= 0.000775
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_p90_absolute_velocity_left >  0.000775
+|   |   |   |--- class: seasonal_periodic
+|   |--- trend_after_r2 >  0.999815
+|   |   |--- local_std_over_scale <= 0.373205
+|   |   |   |--- class: forward_fill
+|   |   |--- local_std_over_scale >  0.373205
+|   |   |   |--- class: seasonal_periodic
+|--- realized_gap_duration_minutes >  247.500000
+|   |--- realized_gap_duration_minutes <= 427.500000
+|   |   |--- normalized_trend_difference <= -0.000030
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_trend_difference >  -0.000030
+|   |   |   |--- class: seasonal_periodic
+|   |--- realized_gap_duration_minutes >  427.500000
+|   |   |--- realized_gap_duration_minutes <= 857.500000
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- realized_gap_duration_minutes >  857.500000
+|   |   |   |--- class: seasonal_periodic
+
+Traffic / 11
+|--- realized_gap_duration_minutes <= 237.500000
+|   |--- trend_before_r2 <= 0.852436
+|   |   |--- normalized_p90_absolute_velocity_left <= 0.000726
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_p90_absolute_velocity_left >  0.000726
+|   |   |   |--- class: seasonal_periodic
+|   |--- trend_before_r2 >  0.852436
+|   |   |--- realized_gap_duration_minutes <= 22.500000
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- realized_gap_duration_minutes >  22.500000
+|   |   |   |--- class: seasonal_periodic
+|--- realized_gap_duration_minutes >  237.500000
+|   |--- realized_gap_duration_minutes <= 427.500000
+|   |   |--- normalized_trend_difference <= -0.000030
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- normalized_trend_difference >  -0.000030
+|   |   |   |--- class: seasonal_periodic
+|   |--- realized_gap_duration_minutes >  427.500000
+|   |   |--- realized_gap_duration_minutes <= 832.500000
+|   |   |   |--- class: seasonal_periodic
+|   |   |--- realized_gap_duration_minutes >  832.500000
+|   |   |   |--- class: seasonal_periodic
