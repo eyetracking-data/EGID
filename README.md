@@ -40,13 +40,13 @@ src/gap_imputation_benchmark/  Installable package
   imputers/                    Candidate-method registries
   selection/                   Selector training, evaluation, and inference
   algorithm/                   Provenance-aware preprocessing pipeline
-scripts/                       Terminal entry points for build, evaluation, training, and artifact download
-notebooks/                     Four-step workflows per domain and algorithm examples
+scripts/                       Command-line scripts for benchmark construction, evaluation, training, runtime analysis, and artifact download
+notebooks/                     Domain-specific workflows, extended evaluation, and algorithm examples
 configs/                       Strict, versioned TOML protocol configurations
 tests/                         Automated tests
 data/                          External-data documentation only; raw data is ignored
 benchmarks/                    Published derived benchmark tables and metadata
-results/                       Published nested-evaluation outputs and metadata
+results/                       Published nested-evaluation outputs, rule-based selection results, and metadata
 artifacts/                     Selector metadata; selector binaries are GitHub Release assets
 docs/                          Methods, feature definitions, and algorithm usage
 ```
@@ -145,6 +145,33 @@ frozen paper-workflow settings are [Eye Tracking](configs/eye_tracking_final.tom
 [Traffic](configs/traffic_final.toml). Their loaders reject missing and unknown
 keys so protocol changes remain explicit.
 
+### Extended Evaluation
+
+The following notebooks examine how well the adaptive selector generalizes
+across Eye Tracking, Weather, and Traffic, which features inform its choices,
+and how robust the observed improvements are. The runtime analysis uses
+Weather data only.
+
+| Notebook | Purpose |
+|---|---|
+| [`compare_imputation_methods.ipynb`](notebooks/compare_imputation_methods.ipynb) | Compares the selector with individual methods and measures how often it selects a method that outperforms the best fixed method. |
+| [`statistical_significance.ipynb`](notebooks/statistical_significance.ipynb) | Uses regression and bootstrap analyses to assess the significance and robustness of differences in normalized reconstruction error. |
+| [`train_test_generalization.ipynb`](notebooks/train_test_generalization.ipynb) | Compares how much of the available improvement over the best fixed method the selector captures on training and held-out gaps. |
+| [`feature_importance.ipynb`](notebooks/feature_importance.ipynb) | Measures how shuffling each context feature affects the fitted selector’s performance on held-out groups. |
+| [`feature_ablation.ipynb`](notebooks/feature_ablation.ipynb) | Retrains the selector with different feature subsets and compares their performance. |
+| [`feature_predictability.ipynb`](notebooks/feature_predictability.ipynb) | Tests whether gaps with similar context features yield better method recommendations than randomly chosen gaps. |
+| [`rule_based_selection.ipynb`](notebooks/rule_based_selection.ipynb) | Compares the Random Forest selector with a shallow decision tree that predicts the best method directly. |
+| [`runtime_analysis.ipynb`](notebooks/runtime_analysis.ipynb) | Compares the runtime of eight fixed methods and three configurations of the adaptive selector on hourly temperature data. |
+
+Run `train_test_generalization.ipynb` before `feature_importance.ipynb` and
+`feature_ablation.ipynb`. Both analyses rely on the fold-specific outputs stored in
+`scratch/selector_generalization/`.
+
+The [detailed Eye Tracking analysis](notebooks/eyetracking/05_detailed_selector_analysis.ipynb)
+examines how often the selector chooses each method and how much of the
+available improvement over PCHIP it captures across the four datasets.
+It also compares predicted and observed reconstruction errors by gap length.
+
 ### Using the Preprocessing Algorithm
 
 `gap_imputation_benchmark.algorithm` implements a three-stage, provenance-aware
@@ -198,4 +225,4 @@ requirements of their external data sources. Consult the relevant guide under
 * Tanja Auge [tanja.auge\@ur.de](mailto:tanja.auge\@ur.de)
 * Marinus Holitschke [marinus.holitschke\@stud.uni-regensburg.de](mailto:marinus.holitschke\@stud.uni-regensburg.de)
 * Jennifer Landes [jennifer.landes\@ur.de](mailto:jennifer.landes\@ur.de)
-* Oliver Ring [oliver.ring\@stud.uni-regensburg.de](mailto:oliver.ring\@stud.uni-regesnburg.de)
+* Oliver Ring [oliver.ring\@stud.uni-regensburg.de](mailto:oliver.ring\@stud.uni-regensburg.de)

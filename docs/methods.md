@@ -137,9 +137,9 @@ For artificial gap $i$ and method $m$, reconstruction quality is measured as nor
 
 The local context is $C_i$, the union of valid left and right context observations; $O_i$ contains valid observations in the recording outside the artificial gap. The outside-gap IQR term avoids an unstable denominator when the local context is nearly constant. Gaps with a non-finite or non-positive normalization scale are excluded from method-score learning and evaluation.
 
-The offline oracle selects the candidate with the lowest observed nRMSE for a
-gap. It uses retained ground truth and is not deployable. It is reported only
-as an upper reference for the possible benefit of gap-specific selection.
+The virtual-best method (VBM) selects the candidate with the lowest observed
+nRMSE for each gap using ground truth. It serves as a reference for quantifying
+the available improvement potential of adaptive method selection.
 
 ## 5. Selector features and training targets
 
@@ -230,18 +230,23 @@ For each outer held-out group:
    hyperparameter results, and group summaries are written to the result
    directory.
 
-Reported domain performance is a macro-average: nRMSE is averaged within each
-held-out group and then averaged across groups. Larger datasets, stations, or
-districts therefore cannot dominate the domain result merely because they
-contribute more gaps.
+We compare three selection strategies in each outer fold.
 
-Three comparison levels are retained:
+| Selection strategy | Selection rule |
+| --- | --- |
+| Best fixed method (BFM) | Choose the candidate with the lowest macro-average nRMSE across the training groups and use it for every gap in the held-out group. |
+| Adaptive selector | Choose the candidate with the lowest predicted nRMSE for each gap. |
+| Virtual-best method (VBM) | Choose the candidate with the lowest observed nRMSE for each gap using the retained ground truth. |
 
-| Level | Definition | Deployment status |
-| --- | --- | --- |
-| Fixed-method reference | Candidate with the lowest mean nRMSE across the complete evaluated benchmark output. | Post-hoc descriptive reference; not a leakage-safe deployment baseline. |
-| Adaptive selector | Lowest predicted nRMSE from the leakage-safe outer-fold selector. | Deployable policy. |
-| Offline oracle | Lowest observed nRMSE using hidden target values. | Not deployable. |
+We select the BFM independently for each outer fold. For each candidate,
+we first average nRMSE across gaps within each training group and then
+give each training group equal weight. In all three domains, the BFM in
+every fold coincides with the method that minimizes macro-average nRMSE
+retrospectively across all groups in that domain.
+
+For each strategy, we average nRMSE across gaps within each held-out group.
+We report the unweighted mean (macro-average) and standard deviation of
+these group-level means.
 
 ## 8. Exclusions and output artifacts
 

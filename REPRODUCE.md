@@ -157,3 +157,21 @@ metadata with any rerun.
 
 Follow every upstream data-source license, attribution requirement, and
 redistribution restriction before publishing or sharing derived outputs.
+
+## 6. Reproducing the Extended Evaluation
+
+An overview of the supplementary analyses is provided in
+[Extended Evaluation](README.md#extended-evaluation). The notebooks use the
+published benchmark tables and evaluation results in `benchmarks/` and `results/`.
+
+The following additional requirements apply.
+
+- `train_test_generalization.ipynb`, `feature_predictability.ipynb`, and
+  `rule_based_selection.ipynb` require the prepared Weather and Traffic data
+  described in Section 2.
+- Run `train_test_generalization.ipynb` before `feature_importance.ipynb` and
+  `feature_ablation.ipynb`.
+- `runtime_analysis.ipynb` requires prepared Weather data and the trained
+  Weather selector described in Section 1.
+- Additional spatial robustness checks in `statistical_significance.ipynb`
+  require `raw/ca_meta.csv` under `TRAFFIC_DATA_DIR`.
