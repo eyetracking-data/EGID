@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "repository": "eyetracking-data/EGID",
-  "release_tag": "v0.1.0",
+  "release_tag": "v0.1.1",
   "artifacts": {
     "eye_tracking": {
       "asset_name": "eye-tracking-selector.joblib",
-      "url": "https://github.com/eyetracking-data/EGID/releases/download/v0.1.0/eye-tracking-selector.joblib",
+      "url": "https://github.com/eyetracking-data/EGID/releases/download/v0.1.1/eye-tracking-selector.joblib",
       "destination": "artifacts/eyetracking/selector.joblib",
       "metadata": "artifacts/eyetracking/metadata.json",
       "size_bytes": 15740082,
@@ -13,7 +13,7 @@
     },
     "traffic": {
       "asset_name": "traffic-selector.joblib",
-      "url": "https://github.com/eyetracking-data/EGID/releases/download/v0.1.0/traffic-selector.joblib",
+      "url": "https://github.com/eyetracking-data/EGID/releases/download/v0.1.1/traffic-selector.joblib",
       "destination": "artifacts/traffic/selector.joblib",
       "metadata": "artifacts/traffic/metadata.json",
       "size_bytes": 38142538,
@@ -21,7 +21,7 @@
     },
     "weather": {
       "asset_name": "weather-selector.joblib",
-      "url": "https://github.com/eyetracking-data/EGID/releases/download/v0.1.0/weather-selector.joblib",
+      "url": "https://github.com/eyetracking-data/EGID/releases/download/v0.1.1/weather-selector.joblib",
       "destination": "artifacts/weather/selector.joblib",
       "metadata": "artifacts/weather/metadata.json",
       "size_bytes": 174442414,
