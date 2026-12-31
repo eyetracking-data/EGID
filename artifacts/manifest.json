@@ -8,8 +8,8 @@
       "url": "https://github.com/eyetracking-data/EGID/releases/download/v0.1.0/eye-tracking-selector.joblib",
       "destination": "artifacts/eyetracking/selector.joblib",
       "metadata": "artifacts/eyetracking/metadata.json",
-      "size_bytes": 5807894,
-      "sha256": "4f01926e969f7efcec905bed31bf39cf608d70cd9702326e3f229ed75b3d2239"
+      "size_bytes": 15740082,
+      "sha256": "b2b82e996a47d064fd09dfeb77c68906d3143ffa5d571e661c115121e95e33e3"
     },
     "traffic": {
       "asset_name": "traffic-selector.joblib",

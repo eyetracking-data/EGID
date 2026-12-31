@@ -29,10 +29,15 @@
     "template"
   ],
   "hyperparameters": {
-    "n_estimators": 300,
-    "min_samples_leaf": 10,
+    "n_estimators": 400,
+    "min_samples_leaf": 5,
     "max_depth": null,
-    "max_features": 1.0
+    "max_features": "sqrt"
+  },
+  "hyperparameter_selection": {
+    "selection_source": "mean inner-LODO nRMSE across completed outer LODO folds",
+    "selected_candidate_index": 1,
+    "mean_inner_lodo_selected_nrmse": 0.22138522827176135
   },
   "random_state": 42,
   "training_rows": 1599,
